@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia de Estudo: Geometria e Proporcionalidade</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --secondary: #3498db;
+            --accent: #e74c3c;
+            --light: #ecf0f1;
+            --dark: #2c3e50;
+            --success: #27ae60;
+        }
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 2rem;
+            border-radius: 10px;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        .topics-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+        
+        .topic-card {
+            background: white;
+            border-radius: 8px;
+            padding: 1.5rem;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .topic-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .topic-title {
+            color: var(--primary);
+            border-bottom: 2px solid var(--secondary);
+            padding-bottom: 0.5rem;
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+        
+        .definition {
+            background-color: #f8f9fa;
+            padding: 1rem;
+            border-left: 4px solid var(--secondary);
+            margin-bottom: 1.5rem;
+            border-radius: 0 5px 5px 0;
+        }
+        
+        .exercise {
+            background-color: #f0f7ff;
+            padding: 1.2rem;
+            border-radius: 5px;
+            margin-bottom: 1.5rem;
+            border: 1px solid #d6e4ff;
+        }
+        
+        .exercise-title {
+            color: var(--secondary);
+            margin-bottom: 0.8rem;
+            display: flex;
+            align-items: center;
+        }
+        
+        .exercise-title::before {
+            content: "▸";
+            margin-right: 0.5rem;
+            color: var(--accent);
+        }
+        
+        .step {
+            margin-bottom: 0.8rem;
+            padding-left: 1rem;
+        }
+        
+        .solution {
+            background-color: #e8f5e9;
+            padding: 1rem;
+            border-radius: 5px;
+            margin-top: 1rem;
+            border-left: 4px solid var(--success);
+        }
+        
+        .solution-title {
+            color: var(--success);
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+        
+        .highlight {
+            background-color: #fffacd;
+            padding: 0.2rem 0.4rem;
+            border-radius: 3px;
+            font-weight: bold;
+        }
+        
+        .formula {
+            font-family: 'Courier New', monospace;
+            background-color: #f5f5f5;
+            padding: 0.5rem;
+            border-radius: 4px;
+            display: inline-block;
+            margin: 0.3rem 0;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 3rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid #ddd;
+            color: #666;
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 768px) {
+            .topics-container {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Guia de Estudo: Geometria e Proporcionalidade</h1>
+        <p class="subtitle">Conceitos, definições e exercícios resolvidos passo a passo</p>
+    </header>
+    
+    <div class="topics-container">
+        
+        <!-- TÓPICO 1: Condição de existência de triângulos -->
+        <div class="topic-card">
+            <h2 class="topic-title">1. Condição de existência de triângulos</h2>
+            <div class="definition">
+                <p><strong>Definição:</strong> Para que três segmentos de reta formem um triângulo, a medida de cada lado deve ser menor que a soma das medidas dos outros dois lados (Desigualdade Triangular).</p>
+                <p class="formula">|b - c| < a < b + c</p>
+            </div>
+            
+            <div class="exercise">
+                <h3 class="exercise-title">Exercício 1</h3>
+                <p>Verifique se é possível construir um triângulo com lados medindo 7 cm, 10 cm e 4 cm.</p>
+                
+                <div class="solution">
+                    <p class="solution-title">Solução:</p>
+                    <div class="step">1. Testamos a condição: cada lado deve ser menor que a soma dos outros dois.</div>
+                    <div class="step">2. 7 < 10 + 4 → 7 < 14 ✓</div>
+                    <div class="step">3. 10 < 7 + 4 → 10 < 11 ✓</div>
+                    <div class="step">4. 4 < 7 + 10 → 4 < 17 ✓</div>
+                    <div class="step">5. <span class="highlight">É possível formar um triângulo com essas medidas.</span></div>
+                </div>
+            </div>
+            
+            <div class="exercise">
+                <h3 class="exercise-title">Exercício 2</h3>
+                <p>Determine o maior valor inteiro que o lado x pode assumir em um triângulo com lados 5 cm e 9 cm.</p>
+                
+                <div class="solution">
+                    <p class="solution-title">Solução:</p>
+                    <div class="step">1. Pela desigualdade triangular: x < 5 + 9 → x < 14</div>
+                    <div class="step">2. Também: 9 < 5 + x → x > 4</div>
+                    <div class="step">3. E: 5 < 9 + x (sempre verdadeiro para x positivo)</div>
+                    <div class="step">4. Portanto: 4 < x < 14</div>
+                    <div class="step">5. <span class="highlight">O maior valor inteiro possível para x é 13 cm.</span></div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- TÓPICO 2: Soma dos ângulos internos de um triângulo -->
+        <div class="topic-card">
+            <h2 class="topic-title">2. Soma dos ângulos internos de um triângulo</h2>
+            <div class="definition">
+                <p><strong>Teorema:</strong> A soma das medidas dos ângulos internos de qualquer triângulo é igual a 180°.</p>
+                <p class="formula">α + β + γ = 180°</p>
+            </div>
+            
+            <div class="exercise">
+                <h3 class="exercise-title">Exercício 1</h3>
+                <p>Em um triângulo, dois ângulos medem 35° e 75°. Qual é a medida do terceiro ângulo?</p>
+                
+                <div class="solution">
+                    <p class="solution-title">Solução:</p>
+                    <div class="step">1. Soma dos ângulos internos = 180°</div>
+                    <div class="step">2. 35° + 75° + x = 180°</div>
+                    <div class="step">3. 110° + x = 180°</div>
+                    <div class="step">4. x = 180° - 110° = 70°</div>
+                    <div class="step">5. <span class="highlight">O terceiro ângulo mede 70°.</span></div>
+                </div>
+            </div>
+            
+            <div class="exercise">
+                <h3 class="exercise-title">Exercício 2</h3>
+                <p>Em um triângulo retângulo, um dos ângulos agudos mede 28°. Qual é a medida do outro ângulo agudo?</p>
+                
+                <div class="solution">
+                    <p class="solution-title">Solução:</p>
+                    <div class="step">1. Em um triângulo retângulo, um ângulo mede 90°.</div>
+                    <div class="step">2. 90° + 28° + x = 180°</div>
+                    <div class="step">3. 118° + x = 180°</div>
+                    <div class="step">4. x = 180° - 118° = 62°</div>
+                    <div class="step">5. <span class="highlight">O outro ângulo agudo mede 62°.</span></div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- TÓPICO 3: Ângulos opostos pelo vértice, complementares e suplementares -->
+        <div class="topic-card">
+            <h2 class="topic-title">3. Ângulos opostos pelo vértice, complementares e suplementares</h2>
+            <div class="definition">
+                <p><strong>Definições:</strong></p>
+                <ul>
+                    <li><strong>Opostos pelo vértice:</strong> Têm o mesmo vértice e lados em prolongamentos opostos. São congruentes.</li>
+                    <li><strong>Complementares:</strong> A soma de suas medidas é 90°.</li>
+                    <li><strong>Suplementares:</strong> A soma de suas medidas é 180°.</li>
+                </ul>
+            </div>
+            
+            <div class="exercise">
+                <h3 class="exercise-title">Exercício 1</h3>
+                <p>Dois ângulos são suplementares. Um deles mede 112°. Qual é a medida do outro?</p>
+                
+                <div class="solution">
+                    <p class="solution-title">Solução:</p>
+                    <div class="step">1. Ângulos suplementares somam 180°.</div>
+                    <div class="step">2. 112° + x = 180°</div>
+                    <div class="step">3. x = 180° - 112° = 68°</div>
+                    <div class="step">4. <span class="highlight">O outro ângulo mede 68°.</span></div>
+                </div>
+            </div>
+            
+            <div class="exercise">
+                <h3 class="exercise-title">Exercício 2</h3>
+                <p>Na figura abaixo, as retas r e s se cruzam. Se o ângulo a mede 40°, qual é a medida do ângulo b (oposto pelo vértice)?</p>
+                
+                <div class="solution">
+                    <p class="solution-title">Solução:</p>
+                    <div class="step">1. Ângulos opostos pelo vértice são iguais.</div>
+                    <div class="step">2. Se a = 40°, então seu oposto pelo vértice também mede 40°.</div>
+                    <div class="step">3. <span class="highlight">O ângulo b (oposto a a) mede 40°.</span></div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- TÓPICO 4: Área de figuras planas -->
+        <div class="topic-card">
+            <h2 class="topic-title">4. Área de figuras planas</h2>
+            <div class="definition">
+                <p><strong>Fórmulas principais:</strong></p>
+                <ul>
+                    <li>Triângulo: A = (b × h)/2</li>
+                    <li>Paralelogramo: A = b × h</li>
+                    <li>Trapézio: A = ((B + b) × h)/2</li>
+                </ul>
+            </div>
+            
+            <div class="exercise">
+                <h3 class="exercise-title">Exercício 1</h3>
+                <p>Calcule a área de um triângulo com base 12 cm e altura 7 cm.</p>
+                
+                <div class="solution">
+                    <p class="solution-title">Solução:</p>
+                    <div class="step">1. Fórmula da área do triângulo: A = (b × h)/2</div>
+                    <div class="step">2. A = (12 cm × 7 cm)/2</div>
+                    <div class="step">3. A = (84 cm²)/2</div>
+                    <div class="step">4. A = 42 cm²</div>
+                    <div class="step">5. <span class="highlight">A área do triângulo é 42 cm².</span></div>
+                </div>
+            </div>
+            
+            <div class="exercise">
+                <h3 class="exercise-title">Exercício 2</h3>
+                <p>Um trapézio tem bases de 8 m e 12 m, e altura de 5 m. Calcule sua área.</p>
+                
+                <div class="solution">
+                    <p class="solution-title">Solução:</p>
+                    <div class="step">1. Fórmula da área do trapézio: A = ((B + b) × h)/2</div>
+                    <div class="step">2. A = ((12 m + 8 m) × 5 m)/2</div>
+                    <div class="step">3. A = (20 m × 5 m)/2</div>
+                    <div class="step">4. A = (100 m²)/2 = 50 m²</div>
+                    <div class="step">5. <span class="highlight">A área do trapézio é 50 m².</span></div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- TÓPICO 5: Proporcionalidade direta e inversa -->
+        <div class="topic-card">
+            <h2 class="topic-title">5. Proporcionalidade direta e inversa</h2>
+            <div class="definition">
+                <p><strong>Definições:</strong></p>
+                <ul>
+                    <li><strong>Direta:</strong> Quando uma grandeza aumenta, a outra aumenta na mesma proporção. y = kx</li>
+                    <li><strong>Inversa:</strong> Quando uma grandeza aumenta, a outra diminui na mesma proporção. y = k/x</li>
+                </ul>
+            </div>
+            
+            <div class="exercise">
+                <h3 class="exercise-title">Exercício 1 (Direta)</h3>
+                <p>Se 3 kg de maçãs custam R$ 15,00, quanto custarão 7 kg?</p>
+                
+                <div class="solution">
+                    <p class="solution-title">Solução:</p>
+                    <div class="step">1. Regra de três direta: 3 kg → R$ 15,00; 7 kg → x</div>
+                    <div class="step">2. 3/15 = 7/x</div>
+                    <div class="step">3. 3x = 15 × 7</div>
+                    <div class="step">4. 3x = 105 → x = 35</div>
+                    <div class="step">5. <span class="highlight">7 kg custarão R$ 35,00.</span></div>
+                </div>
+            </div>
+            
+            <div class="exercise">
+                <h3 class="exercise-title">Exercício 2 (Inversa)</h3>
+                <p>Se 8 operários levam 12 dias para construir um muro, quanto tempo levarão 6 operários?</p>
+                
+                <div class="solution">
+                    <p class="solution-title">Solução:</p>
+                    <div class="step">1. Regra de três inversa: 8 op → 12 dias; 6 op → x dias</div>
+                    <div class="step">2. Como é inversa: 8 × 12 = 6 × x</div>
+                    <div class="step">3. 96 = 6x → x = 96/6 = 16</div>
+                    <div class="step">4. <span class="highlight">6 operários levarão 16 dias.</span></div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- TÓPICO 6: Volume de blocos retangulares -->
+        <div class="topic-card">
+            <h2 class="topic-title">6. Volume de blocos retangulares</h2>
+            <div class="definition">
+                <p><strong>Definição:</strong> Volume é a medida do espaço ocupado por um sólido. Para um bloco retangular (paralelepípedo retângulo):</p>
+                <p class="formula">V = comprimento × largura × altura</p>
+            </div>
+            
+            <div class="exercise">
+                <h3 class="exercise-title">Exercício 1</h3>
+                <p>Calcule o volume de uma caixa d'água com dimensões: 2 m de comprimento, 1,5 m de largura e 1 m de altura.</p>
+                
+                <div class="solution">
+                    <p class="solution-title">Solução:</p>
+                    <div class="step">1. Fórmula do volume: V = comp × larg × alt</div>
+                    <div class="step">2. V = 2 m × 1,5 m × 1 m</div>
+                    <div class="step">3. V = 3 m³</div>
+                    <div class="step">4. <span class="highlight">O volume da caixa d'água é 3 m³ ou 3000 litros.</span></div>
+                </div>
+            </div>
+            
+            <div class="exercise">
+                <h3 class="exercise-title">Exercício 2</h3>
+                <p>Um aquário tem volume de 60 litros. Sabendo que sua base mede 40 cm por 30 cm, qual é sua altura?</p>
+                
+                <div class="solution">
+                    <p class="solution-title">Solução:</p>
+                    <div class="step">1. 60 litros = 60 dm³ = 0,06 m³</div>
+                    <div class="step">2. Convertendo as medidas: 40 cm = 0,4 m; 30 cm = 0,3 m</div>
+                    <div class="step">3. V = comp × larg × alt → 0,06 = 0,4 × 0,3 × h</div>
+                    <div class="step">4. 0,06 = 0,12 × h → h = 0,06/0,12 = 0,5 m</div>
+                    <div class="step">5. <span class="highlight">A altura do aquário é 0,5 m ou 50 cm.</span></div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- TÓPICO 7: Média aritmética -->
+        <div class="topic-card">
+            <h2 class="topic-title">7. Média aritmética</h2>
+            <div class="definition">
+                <p><strong>Definição:</strong> A média aritmética é a soma de todos os valores dividida pelo número de valores. É uma medida de tendência central.</p>
+                <p class="formula">Média = (x₁ + x₂ + ... + xₙ) / n</p>
+            </div>
+            
+            <div class="exercise">
+                <h3 class="exercise-title">Exercício 1</h3>
+                <p>Calcule a média das notas: 7,5; 8,0; 6,5; 9,0; 7,0.</p>
+                
+                <div class="solution">
+                    <p class="solution-title">Solução:</p>
+                    <div class="step">1. Soma das notas: 7,5 + 8,0 + 6,5 + 9,0 + 7,0 = 38</div>
+                    <div class="step">2. Número de notas: 5</div>
+                    <div class="step">3. Média = 38 ÷ 5 = 7,6</div>
+                    <div class="step">4. <span class="highlight">A média das notas é 7,6.</span></div>
+                </div>
+            </div>
+            
+            <div class="exercise">
+                <h3 class="exercise-title">Exercício 2</h3>
+                <p>Em um time de basquete, as alturas dos jogadores são: 1,98 m; 2,05 m; 1,88 m; 2,10 m; 1,92 m. Calcule a altura média.</p>
+                
+                <div class="solution">
+                    <p class="solution-title">Solução:</p>
+                    <div class="step">1. Soma das alturas: 1,98 + 2,05 + 1,88 + 2,10 + 1,92 = 9,93 m</div>
+                    <div class="step">2. Número de jogadores: 5</div>
+                    <div class="step">3. Média = 9,93 ÷ 5 = 1,986 m</div>
+                    <div class="step">4. <span class="highlight">A altura média é aproximadamente 1,99 m.</span></div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- TÓPICO 8: Ângulos internos de polígonos e pavimentação -->
+        <div class="topic-card">
+            <h2 class="topic-title">8. Ângulos internos de polígonos e pavimentação</h2>
+            <div class="definition">
+                <p><strong>Fórmula:</strong> Soma dos ângulos internos de um polígono de n lados: S = (n - 2) × 180°.</p>
+                <p><strong>Pavimentação:</strong> Só é possível quando a soma dos ângulos que se encontram em um vértice é 360°.</p>
+            </div>
+            
+            <div class="exercise">
+                <h3 class="exercise-title">Exercício 1</h3>
+                <p>Calcule a soma dos ângulos internos de um heptágono (7 lados).</p>
+                
+                <div class="solution">
+                    <p class="solution-title">Solução:</p>
+                    <div class="step">1. Fórmula: S = (n - 2) × 180°</div>
+                    <div class="step">2. Para n = 7: S = (7 - 2) × 180°</div>
+                    <div class="step">3. S = 5 × 180° = 900°</div>
+                    <div class="step">4. <span class="highlight">A soma dos ângulos internos é 900°.</span></div>
+                </div>
+            </div>
+            
+            <div class="exercise">
+                <h3 class="exercise-title">Exercício 2</h3>
+                <p>Por que não é possível pavimentar um plano apenas com pentágonos regulares?</p>
+                
+                <div class="solution">
+                    <p class="solution-title">Solução:</p>
+                    <div class="step">1. Ângulo interno do pentágono: (5-2)×180°/5 = 108°</div>
+                    <div class="step">2. Para pavimentar, a soma dos ângulos em um vértice deve ser 360°</div>
+                    <div class="step">3. 108° não divide 360° exatamente: 360/108 ≈ 3,33</div>
+                    <div class="step">4. <span class="highlight">Não é possível porque 108° não é divisor de 360°.</span></div>
+                </div>
+            </div>
+        </div>
+        
+    </div>
+    
+    <footer>
+        <p>Guia de estudo de Geometria, Grandezas e Proporcionalidade</p>
+        <p>Resumo dos principais conceitos matemáticos com exercícios resolvidos passo a passo</p>
+    </footer>
+</body>
+</html>
